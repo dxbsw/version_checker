@@ -1,6 +1,7 @@
 name: "version_checker"
 version: "1.0.0"
 description: "version comparison component"
+url: "https://github.com/dxbsw/version_checker.git"
 license: "MIT"
 dependencies:
   idf:
