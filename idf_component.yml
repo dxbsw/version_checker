@@ -1,0 +1,7 @@
+name: "version_checker"
+version: "1.0.0"
+description: "version comparison component"
+license: "MIT"
+dependencies:
+  idf:
+    version: ">=5.3.0"
